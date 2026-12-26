@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- Requires `parking_lot` 0.13 (was `0.12`), which wants Rust 1.95 or newer.
+
 ## [0.6.0] - 2026-12-04
 
 ### Changed
